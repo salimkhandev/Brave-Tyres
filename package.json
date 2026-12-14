@@ -5,8 +5,8 @@
   "description": "Offline tyre shop inventory management",
   "main": "main.js",
   "scripts": {
-    "start": "node api.js && electron .",
-    "build": "node api.js && node --max-old-space-size=8192 ./node_modules/electron-builder/out/cli/cli.js --win",
+    "start": "electron .",
+    "build": "node --max-old-space-size=8192 ./node_modules/electron-builder/out/cli/cli.js --win",
     "build:nsis": "electron-builder --win --publish never",
     "build:portable": "electron-builder --win portable --publish never",
     "seed": "node seed-data.js",
